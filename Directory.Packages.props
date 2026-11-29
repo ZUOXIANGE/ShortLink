@@ -47,7 +47,7 @@
     -->
     <PackageVersion Include="Quartz" Version="4.7.3" />
     <!-- Dashboard 是 ASP.NET Core 宿主侧组件，只允许 ShortLink.Api 引用。 -->
-    <PackageVersion Include="Quartz.Dashboard" Version="4.7.3" />
+    <PackageVersion Include="Quartz.Dashboard" Version="4.8.1" />
   </ItemGroup>
   <ItemGroup Label="代码生成">
     <!--
