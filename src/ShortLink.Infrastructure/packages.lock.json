@@ -105,9 +105,9 @@
       },
       "Quartz": {
         "type": "Direct",
-        "requested": "[4.7.3, )",
-        "resolved": "4.7.3",
-        "contentHash": "/eX2Xo6eJAfupXGRjmcCy5Jpn/6NOBXDuUKTK2tY228yQ23tYUv0eeejwEbNlyxEJITIv1ajddTmYib+mMBxmQ==",
+        "requested": "[4.8.1, )",
+        "resolved": "4.8.1",
+        "contentHash": "i0s9pxAAQ8FN2LO+JEGQg6DMdAlJ6zOVQ8zPs/xDHAX/zXJLK+WmybQuEab3Lkzv0VcOwPcWwbwNagwt/g1ghA==",
         "dependencies": {
           "Microsoft.Extensions.Configuration.Binder": "10.0.0",
           "Microsoft.Extensions.DependencyInjection": "10.0.0",
