@@ -119,9 +119,9 @@
       },
       "WolverineFx": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "Ygj/Sx+o7Nt+iKsq6BiYW8AnPDUUPJRXGb8PYDZCnvAxCNSaoq11/jUMeBcisllelWjWQX2Wd/v8yVfiknLyEg==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "xhkFc5TD5FfEsV1KH9SCeTmRkHti6v4dob7gIEpoo//oBwusEwQ/5KrNwGs1r1X4DKyLY/jaggt5NDA/WiD1Dw==",
         "dependencies": {
           "Cronos": "0.11.0",
           "JasperFx": "2.102.0",
@@ -141,78 +141,78 @@
       },
       "WolverineFx.EntityFrameworkCore": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "TCFTp9HABtrGhyeNdCqz3F+jMMCDbUIYpUptqlSDAjOBk717WzA+BYw47+gJWazxAgh1P5K7SqrU0v0jHKZnoA==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "Omtdzd0BMVP0SbnmRMb4KA95D7L5C/k+eGkTGBD64pfWBymGn+A/aKudSBIRCUChLaJ9lZhFu5lAL+gTKyfAcA==",
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "10.0.4",
           "Microsoft.EntityFrameworkCore.Design": "10.0.4",
           "Microsoft.EntityFrameworkCore.Relational": "10.0.4",
           "Weasel.EntityFrameworkCore": "9.50.0",
-          "WolverineFx.RDBMS": "6.64.2"
+          "WolverineFx.RDBMS": "6.66.0"
         }
       },
       "WolverineFx.Kafka": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "LmVS1iiL9/HW0NvMFB2zlQGiu82vCMQvhNO64zDyxcfXni4eF1gOuYXuujZrIyr/2I9eSDUMM8HHfCm4RnzphQ==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "n5mPT8y2+HXkgqD9ISnarH93/hVrQ+7cewj1lQECQgZEA2yUAG+yzay7Ib/jai7qil80Y+b3h5wxbGd0FS768A==",
         "dependencies": {
           "Confluent.SchemaRegistry.Serdes.Avro": "2.14.0",
           "Confluent.SchemaRegistry.Serdes.Json": "2.14.0",
-          "WolverineFx": "6.64.2"
+          "WolverineFx": "6.66.0"
         }
       },
       "WolverineFx.MySql": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "HtiKRCO/m3YnnVTwYe0eruGaWwDpVs2a+Te8hngfq9v2rL0Mu+aYZVbZNoYpoVPwWA3XLJ+y0dCk7e1oHZvcGA==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "ZWJYwI9fcTw2qrsxIbKLVd5BzBdw7I0qcSrNUMhW51WAkWY++kzBjlCFEGXQZYidmIxpiw8NJPuYNePA6b0V7g==",
         "dependencies": {
           "MySqlConnector": "2.6.1",
           "Weasel.MySql": "9.50.0",
-          "WolverineFx.RDBMS": "6.64.2"
+          "WolverineFx.RDBMS": "6.66.0"
         }
       },
       "WolverineFx.Postgresql": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "HHFCEutzHAiM8oTG+a+CRaXU08HtZwL0hTs+ilPYMZAdbLQf9M5CaF9JDH2PQx4MS/zBSnDOqXfepr2xMaS+Yg==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "oobtAeDYrzfr2u02GenpAZKOSXpF68Z06NQ2iffS1a7vMwaBdw9fOYBLNhhpBOcCxXWX1u3saLu7mcQT0sLNnA==",
         "dependencies": {
           "Weasel.Postgresql": "9.50.0",
-          "WolverineFx.RDBMS": "6.64.2"
+          "WolverineFx.RDBMS": "6.66.0"
         }
       },
       "WolverineFx.RabbitMQ": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "8GKtsxap6Why8/YZgCcFYNILLoj3pcg/uWcOESd+n5z+hIMM8DGR3zqV4dSm/lhc4lBAF24nogDQoeAcfqaW9A==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "8N0I/hH5aibsbkrHfBX/cRxxUcvZN5y61g78O19TJrqDW86+5halPHdl1Aisj9u4X+UiK9Z37u5mYOevpXojKA==",
         "dependencies": {
           "RabbitMQ.Client": "7.2.2",
-          "WolverineFx": "6.64.2",
-          "WolverineFx.Newtonsoft": "6.64.2"
+          "WolverineFx": "6.66.0",
+          "WolverineFx.Newtonsoft": "6.66.0"
         }
       },
       "WolverineFx.RuntimeCompilation": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "rmjLtFtarXQXCrn+j8u+Wcwq73iLoyP4l2Rk5k+HyldXCwdtLCoMX87LNPf5aWoY5TzdhboV4mNfYJhicqhp3Q==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "hxpb0ITcAbL210hJi6jwyiu3KMY77+R3+SswyotKbxWW3ddM7GmU6LCBSkjR44ykWLTjHUSOexwkriUyGpcHkQ==",
         "dependencies": {
           "JasperFx.RuntimeCompiler": "5.1.0",
-          "WolverineFx": "6.64.2"
+          "WolverineFx": "6.66.0"
         }
       },
       "WolverineFx.Sqlite": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "sSb1EkbgK7wEZ8hSbSd2+ZgGUrtV/upbynchTvYRBWPR+IrLEOwm6nnxGfHdWhTohEJ+QN9b8XqeFg20zdpABA==",
+        "requested": "[6.66.0, )",
+        "resolved": "6.66.0",
+        "contentHash": "bGGiYbYE01tTgZn1C5cuOTHAOWv4uPc6pTjWdb5qhxkEqbZHQSDke0ORRBfV4ioC3i9eVgY+EKOrZO3/uINnpQ==",
         "dependencies": {
           "Weasel.Sqlite": "9.50.0",
-          "WolverineFx.RDBMS": "6.64.2"
+          "WolverineFx.RDBMS": "6.66.0"
         }
       },
       "ZiggyCreatures.FusionCache": {
@@ -1208,20 +1208,20 @@
       },
       "WolverineFx.Newtonsoft": {
         "type": "Transitive",
-        "resolved": "6.64.2",
-        "contentHash": "WYeWuhZAj8Is4bAF/uv2axFiDL+xI+qpUTekK2vN1lIoIGzezG3+vNlfyW2xC3bj/vLq8LoBDz6clF9CKWcV5Q==",
+        "resolved": "6.66.0",
+        "contentHash": "jU8f2NGZ13Fd8z10V3+Q33hDZU0YA4eVzlTWkeeG52/r0eJOF1ye5WwnhEFSvM3N7vEUZUK/om2M4hS8yZSQYQ==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "WolverineFx": "6.64.2"
+          "WolverineFx": "6.66.0"
         }
       },
       "WolverineFx.RDBMS": {
         "type": "Transitive",
-        "resolved": "6.64.2",
-        "contentHash": "EPMlZmGXsy0E/E6ule58yCal+IREHAhwyKk01EH0R2FWYCBhVbnd1+II0WE6EH+me9Ay5pGh7vvQKi2jQbGpyg==",
+        "resolved": "6.66.0",
+        "contentHash": "lif/H90tK0EDo9DjhXN4TE8aKtwEN82HZKFgG7Nimhl9cTE292jFEMLA+7mlP+ip31MKqqdapKz6JzRj1rp0Vw==",
         "dependencies": {
           "Weasel.Core": "9.50.0",
-          "WolverineFx": "6.64.2"
+          "WolverineFx": "6.66.0"
         }
       },
       "shortlink.application": {
