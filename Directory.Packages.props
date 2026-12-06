@@ -124,19 +124,19 @@
       全部编排包必须同版本，否则 Aspire.Hosting 会出现版本打架。
       17.0.0 于 2026-11-18 通过 nuget.org flat container API 核对为当前稳定版。
     -->
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.MySql" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Redis" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Kafka" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="17.0.0" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.MySql" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Redis" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Kafka" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="17.0.1" />
     <!--
       发布端（publish）：`aspire publish` 用它们把资源图落成 compose / Helm chart。
       自 17.0.0 起 Kubernetes 也发了稳定版，不再需要跟 preview 版本走。
     -->
-    <PackageVersion Include="Aspire.Hosting.Docker" Version="17.0.0" />
-    <PackageVersion Include="Aspire.Hosting.Kubernetes" Version="17.0.0" />
+    <PackageVersion Include="Aspire.Hosting.Docker" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Kubernetes" Version="17.0.1" />
   </ItemGroup>
   <ItemGroup Label="测试">
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.1" />
